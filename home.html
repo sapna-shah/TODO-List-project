@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My To Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sidebar: History -->
+  <aside class="sidebar" id="sidebar">
+    <h2 class="sidebar-heading">History</h2>
+    <hr />
+    <div id="history-container"></div>
+  </aside>
+
+  <!-- Toggle Button (for mobile) -->
+  <button class="menu-toggle" onclick="toggleHistory()">☰</button>
+
+  <!-- Main Content: To Do List -->
+  <main id="main-content">
+    <h1 class="main-heading">My To Do List</h1>
+    <form class="input-section" onsubmit="addTask(); return false;">
+      <input type="text" id="task-input" placeholder="Enter your task" autocomplete="off" />
+      <button id="add-btn" type="submit">+</button>
+    </form>
+    <ul id="task-list-ul" class="task-list"></ul>
+    <button id="submit-all-btn">Submit All</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
